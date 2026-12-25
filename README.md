@@ -2,9 +2,6 @@
 
 When the MQ-6 reading reaches the alarm threshold, the ESP32 turns on a buzzer and an LED. A Blynk automation sends an **email alert to Gmail** and a **push notification to the Blynk mobile app**. The dashboard updates about once a second and lets you adjust the threshold over Wi-Fi.
 
-> [!WARNING]
-> This is an educational prototype. Use a certified alarm for gas safety. The sketch reports raw ADC counts and cannot measure gas concentration in ppm or confirm that an area is safe.
-
 ```mermaid
 flowchart LR
     sensor["MQ-6"] -->|AO| scale["Voltage divider"]
